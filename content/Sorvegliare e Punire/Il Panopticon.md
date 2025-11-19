@@ -1,0 +1,1 @@
+^[scrivere anche riguardo il Panopticon 2.0] a
